@@ -1,0 +1,13 @@
+My Experience at the Science Exhibition - Thakur College, 2025
+
+I never thought I would be writing about this, but here we are. Last Thursday was one of those unexpectedly good days where everything just kind of clicked. Our department hosted its annual science exhibition, and honestly? I almost skipped it.
+
+The morning started badly - I spilled chai on my notes and then could not find my college ID anywhere. Classic me. But once I got to the exhibition hall around 10:30, I forgot about all of that pretty quickly.
+
+There were around fifteen projects on display. Some were impressive, some were clearly last-minute jobs. A group from the AIML second year had this cool face recognition attendance system running on a Raspberry Pi. It kept confusing two girls who apparently look nothing alike, which made everyone laugh. The team took it in good stride though.
+
+What really grabbed my attention was a project on water quality prediction using machine learning. A girl named Priya had trained a model on local river data and was explaining how turbidity measurements could predict contamination risk before lab tests come back. I stayed at her table for almost twenty minutes asking questions.
+
+I submitted my own project on AI content detection - TruthLens AI. Getting people to actually try it was the fun part. One professor pasted a paragraph and genuinely seemed surprised when the tool flagged it as AI-assisted. He laughed and said he had asked ChatGPT to clean it up a little. Exactly the use case I had built it for.
+
+Overall it was a good day. Exhausting, yes. But the kind of exhausting where you feel like you actually did something.

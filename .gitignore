@@ -1,0 +1,40 @@
+# Environment Variables (NEVER commit your API keys)
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+.env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary screenshot files used for PDF generation
+home_dashboard.png
+analyze_content.png
+assessment_report.png
+
+# Generated PDF documentation (not needed in repo)
+TruthLens_AI_Project_Documentation.pdf
+
+# Temporary / scratch scripts
+create_demo_files.py
+
+# Streamlit local cache
+.streamlit/secrets.toml
